@@ -2,7 +2,7 @@
 
 An interactive Tableau dashboard that tracks vehicle sales revenue, vehicles sold, and average selling price. It shows how sales changed year over year and which brands, body styles, and dealer regions generated the most revenue.
 
-[View the interactive dashboard on Tableau Public](https://public.tableau.com:9443/views/car_sales_tableau/CarSalesDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/app/profile/tajae.paul/viz/car_sales_tableau/CarSalesDashboard)
 
 ## Dashboard Preview
 
